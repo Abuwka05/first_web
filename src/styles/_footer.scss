@@ -1,0 +1,64 @@
+.footer {
+    position: relative;
+    background-color: #000;
+    padding-top: 30px;
+    padding-bottom: 50px;
+    &-logo {
+        img {
+            height: 92px;
+            width: 92px;
+            object-fit: cover;
+            object-position: center;
+            aspect-ratio: 1;
+        }
+    }
+    &-top {
+        display: flex;
+        justify-content: space-between;
+        grid-gap: 20px;
+        align-items: end;
+    }
+
+    &-item {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: end;
+        justify-content: end;
+        grid-gap: 90px;
+        max-width: 400px;
+    }
+
+    &__title-h4 {
+        text-decoration: none;
+        font-family: 'Roboto';
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 100%;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.7);
+    }
+
+    &__adress-link {
+        line-height: 125%;
+        font-family: 'Roboto';
+        font-size: 16px;
+        font-weight: 400;
+        color: rgba(255, 255, 255, 0.7);
+        display: inline-block;
+        text-decoration: none;
+    }
+    &__adress {
+        li + li {
+            margin-top: 20px;
+        }
+    }
+
+    &__title-h5 {
+        font-family: 'Roboto';
+        font-size: 16px;
+        font-weight: 400;
+        color: rgba(255, 255, 255, 0.7);
+        line-height: 125%;
+    }
+}

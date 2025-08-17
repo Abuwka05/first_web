@@ -1,0 +1,22 @@
+@media screen and (max-width: 770px) {
+    .twoLines {
+        margin-top: 100px;
+
+        padding: 10px;
+
+        &__title__h2 {
+            font-size: 35px;
+            padding-bottom: 30px;
+            line-height: 40px;
+        }
+        &__title__h4 {
+            padding-bottom: 20px;
+            font-size: 20px;
+        }
+        &-cart {
+            grid-gap: 30px;
+            padding-bottom: 30px;
+            flex-direction: column;
+        }
+    }
+}

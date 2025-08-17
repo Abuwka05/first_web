@@ -1,0 +1,22 @@
+@media screen and (max-width: 780px) {
+    .footer-item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        grid-gap: 20px;
+        text-align: center;
+    }
+
+    .footer-top {
+        grid-gap: 20px;
+        flex-wrap: wrap;
+        align-items: center;
+        flex-direction: column;
+        margin-left: 60px;
+        margin-right: 60px;
+    }
+    .footer__title-h4 {
+        font-size: 18px;
+    }
+}

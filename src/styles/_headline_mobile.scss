@@ -1,0 +1,39 @@
+@media screen and (max-width: 770px) {
+    .headline {
+        background: border-box;
+        margin-bottom: 50px;
+
+        position: relative;
+        &::after {
+            display: block;
+            content: '';
+            width: 100%;
+            height: 800px;
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            top: 0;
+            background-position: top right;
+            background-repeat: no-repeat;
+            background-image: url(../assets/images/mobile.png);
+            background-size: cover;
+            background-position-x: left;
+        }
+        &__box {
+            padding-top: 100px;
+            justify-content: center;
+            text-align: center;
+            margin: 10px;
+        }
+
+        &-title-h1 {
+            width: 200px;
+            font-size: 42px;
+        }
+        &-text {
+            font-size: 24px;
+            text-align: center;
+            justify-content: center;
+        }
+    }
+}

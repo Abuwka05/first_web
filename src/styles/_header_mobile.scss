@@ -1,0 +1,45 @@
+@media screen and (max-width: 780px) {
+    .header {
+        padding: 10px 20px;
+        background-color: rgba(24, 24, 24, 1);
+        margin: 0;
+        position: fixed;
+
+        &__box {
+            margin-top: 30px;
+            margin-bottom: 20px;
+        }
+
+        &__nav {
+            justify-content: space-between;
+            flex-direction: column;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            right: -200px;
+            background: rgba(24, 24, 24, 1);
+            width: 200px;
+            height: 100%;
+            padding-top: 65px;
+            transition: 0.3s;
+            text-align: center;
+
+            li {
+                width: 100%;
+
+                a:hover {
+                    font-size: 24px;
+                    margin-left: 24px;
+                }
+            }
+        }
+    }
+
+    .burger,
+    .nav_burger {
+        display: block;
+        position: absolute;
+        right: 0;
+        margin-right: 20px;
+    }
+}

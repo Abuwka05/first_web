@@ -1,0 +1,22 @@
+@media only screen and (max-width: 770px) {
+    .video-title-h3 {
+        font-family: 'Nerko One';
+        font-size: 35px;
+
+        max-height: 95px;
+    }
+    .video-text {
+        font-size: 23px;
+    }
+
+    .video__top {
+        display: grid;
+        gap: 30px;
+        margin-left: 60px;
+        margin-right: 60px;
+    }
+    .video-cart__videos {
+        border: 0;
+        width: 100%;
+    }
+}
